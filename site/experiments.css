@@ -1,0 +1,76 @@
+/* Moving illustrations for the pocket guide. */
+.experiment { clear:both; border-top:1px dashed var(--stitch); margin-top:14px; padding-top:12px }
+.experiment .label { font-size:11px; color:var(--red); margin-bottom:8px }
+.experiment svg {
+  display:block; aspect-ratio:360/106;
+  background:light-dark(#e9dfc3, #112333); fill:var(--ink); width:100%; overflow:hidden;
+  border:1px solid var(--line);
+  --mail:light-dark(#fff5da, #314f61);
+  --success:light-dark(#245644, #a5e5bb);
+  --warning:light-dark(#a33116, #ffaf86);
+  --outline:light-dark(#193439, #d0dbe1);
+}
+@media (max-width:430px) {
+  .crossing .experiment svg { width:calc(100% + 14px); margin-inline:-7px; max-height:none }
+}
+.experiment text { font:bold 13px var(--mono); letter-spacing:.02em }
+.experiment .sun { fill:var(--hot) }
+.guide .experiment p { font-size:15px; line-height:1.35; margin-block:11px; min-height:4.05em; text-wrap:pretty }
+.options { display:flex; flex-wrap:wrap; gap:9px }
+.options button {
+  min-height:44px; flex:auto; padding:6px 9px; font-size:14px; letter-spacing:-.02em; font-weight:550;
+  border:1px solid var(--ink); border-radius:3px; box-shadow:0 2px var(--ink); background:var(--stock)
+}
+.options button:only-child, .options button[aria-pressed=true] { color:var(--paper); background:var(--ink) }
+.handbook .options button:hover { color:var(--on-light); background:#fac098 }
+.options button:active { transform:translateY(2px); box-shadow:none }
+.handbook .options button:focus-visible { outline:2px solid var(--ink); outline-offset:3px }
+.handbook .options button[aria-pressed=true]::before { content:"✓ " / "" }
+@media (max-width:380px) {
+  .guide .experiment p { font-size:14px }
+  .options { gap:6px }
+  .options button { padding:5px 6px; font-size:13px }
+}
+@media (max-height:675px) {
+  .handbook .pages { padding-block:12px }
+  .handbook .guide h3 { font-size:30px; margin-bottom:7px }
+  .handbook .guide article:not(.crossing) > p:first-of-type { min-height:0; font-size:15px; line-height:1.3 }
+  .handbook .stamp { margin-bottom:6px; width:60px }
+  .handbook .stamp span { font-size:8px }
+  .guide .experiment p { min-height:0; font-size:14px }
+  .experiment svg { max-height:84px }
+  .experiment { margin-top:10px; padding-top:7px }
+}
+.played .appear { animation:print-in .42s ease-out both }
+.played .soar { animation:lift .96s cubic-bezier(.24,.74,.4,1) both }
+.played .bob { animation:bob .8s ease-out both }
+.played .direct { animation:direct .65s ease-in-out both }
+.played .detour { animation:detour 1.8s ease-in-out both }
+.played .unlock { animation:unlock .65s ease-out both }
+.experiment:not(.played) .unlock { transform:translateY(-56px) }
+.played .pass { animation:pass .9s ease-in-out both }
+.played .bounce { animation:refused .87s ease-in-out both }
+.played .deliver { animation:deliver .9s ease-in-out both }
+.experiment:not(.played) .deliver { opacity:0 }
+.played .go { animation:go 1s linear both }
+.played .halt { animation:halt .55s linear both }
+.played .depart { animation:depart .86s ease-in both }
+@keyframes print-in { from { opacity:0; transform:translateY(8px) } }
+@keyframes lift { from { transform:translate(-175px,50px) rotate(24deg) } 60% { transform:translate(-34px,-6px) rotate(12deg) } }
+@keyframes bob { from { transform:translateY(-6px) rotate(-6deg) } 40% { transform:translateY(3px) rotate(4deg) } }
+@keyframes direct { from { transform:translateX(-124px) } }
+@keyframes detour { from { transform:translateX(-248px) } 35%,60% { transform:translateX(-124px) } }
+@keyframes unlock { to { transform:translateY(-56px) } }
+@keyframes pass { from { transform:translateX(-169px) } }
+@keyframes refused { from { transform:translateX(-42px) } 55% { transform:translateX(31px) } }
+@keyframes deliver { 88% { opacity:1 } to { transform:translateX(238px);opacity:0 } }
+@keyframes go { from { transform:translateX(-208px) } }
+@keyframes halt { from { transform:translateX(-53px) } }
+@keyframes depart { to { transform:translateY(-90px) } }
+@media (prefers-reduced-motion:reduce) {
+  .experiment .unlock { transform:translateY(-56px) }
+  .experiment :is(.deliver,.depart) { opacity:0 }
+}
+:root:has(#motion[aria-pressed=true]) .experiment * { animation:none }
+:root:has(#motion[aria-pressed=true]) .experiment .unlock { transform:translateY(-56px) }
+:root:has(#motion[aria-pressed=true]) .experiment :is(.deliver,.depart) { opacity:0 }

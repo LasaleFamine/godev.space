@@ -1,0 +1,56 @@
+name: Check and release
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+permissions: {}
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Test both languages and build the static site
+        run: npm run build
+      - name: Check Git revision
+        run: test "$(cat dist/release.txt)" = "$GITHUB_SHA"
+
+  production:
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    concurrency:
+      group: godev-space-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install git-cliff
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --silent --show-error --location --output git-cliff.tgz \
+            https://github.com/orhun/git-cliff/releases/download/v2.14.2/git-cliff-2.14.2-x86_64-unknown-linux-gnu.tar.gz
+          echo '24f397c733add5390fdceee3a2088588ab0d5f944ce00d34cb7029b888cf2db4  git-cliff.tgz' | sha256sum --check
+          tar -xzf git-cliff.tgz --strip-components=1 git-cliff-2.14.2/git-cliff
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Verify live commit and publish release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/release.sh

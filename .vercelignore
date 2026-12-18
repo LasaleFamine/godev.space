@@ -1,0 +1,13 @@
+design/
+reports/
+dist/
+.build-*/
+node_modules/
+.env*
+.vscode/
+scripts/audit.cjs
+scripts/serve.cjs
+scripts/release.sh
+.github/
+*.md
+*.log

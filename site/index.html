@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5eedb">
+  <title>Alessio Occhipinti | AI Engineer, Software Architect &amp; Mentor</title>
+  <meta name="description" content="Alessio Occhipinti, AI engineer and software architect in Sicily. Generative AI pilots, architecture reviews, hands-on mentoring and AI workshops for teams.">
+  <link rel="canonical" href="https://godev.space/">
+  <link rel="alternate" hreflang="en" href="https://godev.space/">
+  <link rel="alternate" hreflang="it" href="https://godev.space/it/">
+  <link rel="alternate" hreflang="x-default" href="https://godev.space/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:url" content="https://godev.space/">
+  <meta property="og:site_name" content="godev.space">
+  <meta property="og:title" content="Alessio Occhipinti | AI Engineer &amp; Software Architect">
+  <meta property="og:description" content="Try a simulated launch from Sicily and see how I design AI systems you can delegate work to. Architecture reviews, mentoring and workshops for teams.">
+  <meta property="og:image" content="https://godev.space/orbita-en.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Saturn above Mount Etna and a radio dish on the Sicilian coast. “Set the mission. Let it fly.” Alessio Occhipinti, AI Engineer and Software Architect.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://godev.space/orbita-en.jpg">
+  <meta name="twitter:image:alt" content="Saturn above Mount Etna and a radio dish on the Sicilian coast. “Set the mission. Let it fly.” Alessio Occhipinti, AI Engineer and Software Architect.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://godev.space/#profile","url":"https://godev.space/","name":"Alessio Occhipinti | AI Engineer, Software Architect & Mentor","description":"Alessio Occhipinti, AI engineer and software architect in Sicily. Generative AI pilots, architecture reviews, hands-on mentoring and AI workshops for teams.","inLanguage":"en","mainEntity":{"@type":"Person","@id":"https://godev.space/#alessio","name":"Alessio Occhipinti","url":"https://godev.space/","jobTitle":"AI Engineer & Software Architect","sameAs":["https://github.com/lasalefamine","https://linkedin.com/in/alessioocchipinti"],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Generative AI pilots","url":"https://godev.space/#contact"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Software architecture reviews","url":"https://godev.space/#contact"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Technical mentoring","url":"https://godev.space/#learn"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI workshops","url":"https://godev.space/#learn"}}]}}</script>
+  <link rel="icon" href="favicon.png" type="image/png" sizes="48x48">
+  <link rel="alternate" type="application/atom+xml" title="godev.space" href="feed.xml">
+  <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-condensed-latin-700-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="orbita.css">
+  <script defer src="./language.js"></script>
+  <script defer src="guide.js"></script>
+  <script defer src="station.js"></script>
+  <script defer src="mission.js"></script>
+</head>
+<body>
+  <a class="skip" href="#control">Skip to the simulation</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 52 42">
+      <g transform="rotate(-27 26 21)">
+        <path d="M9 20a17 17 0 0 1 34 0zm1 6a17 17 0 0 0 32 0z" fill="currentColor"/>
+        <path d="M0 23h51" stroke="currentColor" stroke-width="2.8"/>
+        <circle cx="45" cy="11" r="4.3" fill="var(--hot)"/>
+      </g>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 20 20"><path d="M4 16 16 4M4 4h12v12" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2 9 10 3-10 2-2 10-2-10L0 12l10-3z"/></symbol>
+    <symbol id="wave" viewBox="0 0 32 20"><path d="M0 10h6l3-7 5 15 4-17 4 14 2-5h8" stroke="currentColor" stroke-width="2.5" fill="none"/></symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap mast">
+      <a class="name" href="#top"><img src="avatar.webp" width="44" height="44" alt="">Alessio Occhipinti</a>
+      <nav aria-label="Portfolio">
+        <a href="#control">Mission control</a><a href="#work">Work</a><a href="#about">About</a><a href="#learn">Learn</a>
+      </nav>
+      <label class="theme-picker" title="Theme">
+        <svg aria-hidden="true" viewBox="0 0 32 22" width="32" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <g class="lunar"><path d="M17.9 14.3A8.3 8.3 0 1 1 8 3.1a8.6 8.6 0 0 0 9.9 11.2Z"/><path d="M15.7 2v6m-3-3h6" stroke="var(--hot)"/></g>
+          <g class="solar"><circle cx="10.5" cy="11" r="4.3" fill="var(--hot)" stroke="none"/><path d="M10.5 1.5V4m0 14v2.5M1 11h2.5m14 0H20M3.8 4.3 5.5 6m10 10 1.7 1.7M3.8 17.7 5.5 16m10-10 1.7-1.7"/></g>
+          <path d="m25 10 3 3 3-3"/>
+        </svg>
+        <select id="theme" aria-label="Theme">
+          <option value="system">Use system setting</option>
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+      </label>
+      <a id="language" class="language" href="it/index.html" hreflang="it" lang="it" aria-label="IT · Italiano" title="Italiano">IT</a>
+      <a class="cta" href="#contact">Work with me <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section class="poster" aria-labelledby="title">
+      <div class="landscape" aria-hidden="true">
+        <canvas id="dusk"></canvas>
+        <canvas id="sky"></canvas>
+        <canvas id="link"></canvas>
+      </div>
+      <div class="wrap hero">
+        <p class="label role"><svg aria-hidden="true"><use href="#star"/></svg>AI Engineer &amp; Software Architect</p>
+        <h1 id="title">Set the mission.<br><em>Let it fly.</em></h1>
+        <p class="intro">I build systems with <a class="term" href="#word-generate">generative AI</a> that take on whole tasks within limits you set. I teach people how AI works and <a class="mentor-link" href="#learn">mentor engineers</a> on real projects.</p>
+        <a class="work-link" href="#work">Work <span aria-hidden="true">↘</span></a>
+        <div class="routes">
+          <a class="enter" href="#control"><span aria-hidden="true">↓</span> Delegate a launch</a>
+          <a class="library" href="#guide"><svg width="20" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M11 4Q6 1 1 2v13q5-1 10 1 5-2 10-1V2q-5-1-10 2v12"/></svg> AI in plain words</a>
+        </div>
+      </div>
+      <div class="wrap transmission" aria-hidden="true">
+        <span class="label"><svg><use href="#wave"/></svg> First transmission · Sicilia</span>
+        <em>Ciao, mondo!</em>
+      </div>
+      <div class="wrap horizon">
+        <span class="label"><i aria-hidden="true"></i> Sicilia &nbsp; / &nbsp; Ground station</span>
+        <button id="motion" type="button" aria-pressed="false" aria-label="Pause orbital motion" hidden><span class="pause-icon" aria-hidden="true"></span><span class="motion-copy">Pause motion</span></button>
+      </div>
+    </section>
+    <section class="console" id="control" tabindex="-1" aria-label="Mission control">
+      <div class="wrap deck">
+        <div class="brief">
+          <h2 class="label"><svg aria-hidden="true"><use href="#wave"/></svg> Mission control <span>Simulation</span></h2>
+          <div class="dispatch" hidden>
+            <h3 lang="it">“Ciao, mondo!”</h3>
+            <p>First transmission from the village</p>
+            <dl>
+              <dt>Your deadline</dt><dd id="deadline"></dd>
+              <dt>Auto-launch</dt><dd id="liftoff"></dd>
+            </dl>
+          </div>
+          <div class="assignment">
+            <h3>Reconnect the village.</h3>
+            <p id="objective">Set a deadline. The station will launch a relay satellite on its own when the wind drops to <strong>20 km/h</strong> or less.</p>
+            <div class="selector">
+              <label for="slot">Launch by</label>
+              <output id="time" for="slot">20:30</output>
+              <input id="slot" type="range" min="0" max="6" step="1" value="5" aria-describedby="objective">
+              <div class="scale" aria-hidden="true"><span>18:00</span><span>19:00</span><span>20:00</span><span>21:00</span></div>
+            </div>
+            <label class="gust"><input type="checkbox" id="gust" checked> Simulate a gust at 19:00</label>
+          </div>
+        </div>
+        <div class="receiver" aria-hidden="true">
+          <svg viewBox="0 0 204 128">
+            <path d="M13 1h178q12 0 12 12v102q0 12-12 12H13q-12 0-12-12V13Q1 1 13 1" fill="#121919" stroke="#525651" stroke-width="2"/>
+            <rect x="9" y="9" width="186" height="110" rx="6" fill="#eee2be"/>
+            <path d="M22 69a101 101 0 0 1 160 0" fill="none" stroke="#1b2e31" stroke-width="2"/>
+            <g id="ticks"></g>
+            <path d="M102 30a101 101 0 0 1 80 39" stroke="#ce4a27" stroke-width="5" fill="none"/>
+            <g text-anchor="middle" fill="#293735" font-size="9" font-family="monospace">
+              <text x="34" y="76">0</text><text x="63" y="53">10</text><text x="102" y="45">20</text><text x="141" y="53">30</text><text x="170" y="76">40</text>
+              <text x="102" y="75" font-size="12" letter-spacing="2">WIND</text>
+              <text x="102" y="90" font-size="10">km/h</text>
+            </g>
+            <g class="needle"><path d="M100 113 102 20 104 113" fill="#cd3d19"/><circle cx="102" cy="112" r="6" fill="#192628"/></g>
+            <path d="M9 119V99l38 3q55 4 110 0l38-3v20Z" fill="#1e2929"/>
+          </svg>
+          <div class="receiver-lamps"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="readout">
+          <div role="status" aria-live="polite" aria-atomic="true">
+            <div class="label" id="status">Ready to delegate</div>
+            <h3 id="result">18:00 · Wind 36 km/h</h3>
+            <p id="reason">The forecast looks good for 19:00. The station checks the wind every 30 minutes.</p>
+          </div>
+          <div class="switches">
+            <button type="button" id="launch">Delegate launch ↗</button>
+            <button type="button" id="recall" hidden>Stop</button>
+            <button type="button" id="reset" hidden>Restart</button>
+          </div>
+          <a class="proof" href="#waymark" hidden>See what I delegate in Waymark ↗</a>
+        </div>
+      </div>
+      <details class="wrap log" hidden>
+        <summary>View decision log</summary>
+        <ol></ol>
+      </details>
+      <noscript><p class="wrap">The mission needs JavaScript. You can still read the case studies below.</p></noscript>
+      <details class="wrap field-note" id="waymark">
+        <summary><span class="label">In practice · Waymark</span><span>Update my trip. Leave the hotel choice to me.</span><i aria-hidden="true"></i></summary>
+        <div>
+          <p>In Waymark, the travel planner I built, I set <a class="term" href="#word-permissions">permissions</a> once per trip. I can let an <a class="term" href="#word-agent">AI agent</a> change my walking route as often as needed. Only I can mark a hotel as my final choice.</p>
+          <p>Released feature · Example with decisions switched off</p>
+          <ul><li>Add a café to the walk <b>Allowed</b></li><li>Mark a hotel as my final choice <b>Blocked</b></li></ul>
+          <small>Fictional itinerary. The planner records choices. It doesn’t make reservations.</small>
+        </div>
+      </details>
+    </section>
+    <section class="wrap work" id="work" aria-labelledby="work-title">
+      <div class="section-title"><h2 id="work-title">Selected work</h2><span class="label">Engineering notes &nbsp; / &nbsp; 01–03</span></div>
+      <details id="pasupoto" open>
+        <summary><span class="index">01</span><strong>Pasupōto</strong><span>You heard “Shinjuku.” Do you get on?</span><i aria-hidden="true"></i></summary>
+        <div class="story">
+          <div><h3 class="label">Travel Japanese · Live product</h3>
+            <p>You can ask “Does this train go to Shinjuku?” in perfect Japanese and still board the wrong train. All it takes is missing the “doesn’t” in “This one doesn’t stop at Shinjuku.”</p>
+            <p>I built Pasupōto for Italian speakers travelling to Japan. It tracks two skills separately. Can you ask the question? Can you act on the reply? The course picks what to review. Next time you’re on that platform, the reply might change.</p>
+            <a class="try-course" href="https://pasupoto.godev.space/#prova" target="_blank" rel="noopener noreferrer">Try the station scene in Italian <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <p class="limit">Next I’d give an AI study planner some <a class="term" href="#word-context">context</a> about your trip and yesterday’s practice. How would it use your next five minutes? Change the result on the ticket to try it.</p>
+          </div>
+          <figure class="evidence ticket">
+            <figcaption class="label">AI study plan · Concept</figcaption>
+            <div class="rail" aria-hidden="true">
+              <svg viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M12 37 4 49m40-12 8 12M9 44h38M21 7V3h14v4"/>
+                <rect x="7" y="7" width="42" height="31" rx="8"/>
+                <path d="M7 25h42M28 7v18M8 14h40"/>
+                <g fill="currentColor"><circle cx="16" cy="31" r="2"/><circle cx="40" cy="31" r="2"/></g>
+              </svg>
+              <span>Shinjuku</span><span lang="ja">新宿</span>
+            </div>
+            <fieldset>
+              <legend>Change yesterday’s result</legend>
+              <label><input type="radio" name="practice" value="listen" checked aria-describedby="next-listen">I asked but missed the reply.</label>
+              <label><input type="radio" name="practice" value="ask" aria-describedby="next-ask">I needed a hint to ask.</label>
+            </fieldset>
+            <span class="label">Your next five minutes</span>
+            <div class="route route-listen" id="next-listen">
+              <p>Listen for the difference.</p>
+              <span>2 min · Hear two different replies.<br>3 min · Decide which train to board.</span>
+            </div>
+            <div class="route route-ask" id="next-ask">
+              <p>Ask without a hint.</p>
+              <span>2 min · Build the question aloud.<br>3 min · Ask again for a new destination.</span>
+            </div>
+            <small>Two sample plans written for this demo. No live AI.</small>
+          </figure>
+        </div>
+      </details>
+      <details id="studio">
+        <summary><span class="index">02</span><strong>Studio</strong><span>Today’s quote starts ten years ago.</span><i aria-hidden="true"></i></summary>
+        <div class="story">
+          <div><h3 class="label">Personal AI assistants · In development</h3>
+            <p>I built Studio to take the legwork out of everyday decisions. It gives your team of <a class="term" href="#word-agent">AI assistants</a> a shared <a class="term" href="#word-memory">memory</a> of your clients and past projects. They learn how you work from the documents and examples you choose to share.</p>
+            <p>Imagine a client asks, “Can you do the catalogue again, just like last time?” You ask Studio for a quote. One assistant <a class="term" href="#word-rag">digs up the job report</a> from ten years ago. Another compares it with the new brief and drafts a quote in your voice.</p>
+            <p class="limit">You’d forgotten the report even existed. It flags two days of work you never billed for. This time you can price them in or ask for the translations up front.</p>
+          </div>
+          <figure class="evidence estimate">
+            <figcaption class="label">From the archive · 10 years ago</figcaption>
+            <blockquote>“Translations arrived after layout. Two extra days reworking the pages. Never billed.”</blockquote>
+            <fieldset>
+              <legend>When will the translations arrive this time?</legend>
+              <label><input type="radio" name="translations" value="late" checked aria-describedby="quote-late">After the first layout</label>
+              <label><input type="radio" name="translations" value="early" aria-describedby="quote-early">Before layout begins</label>
+            </fieldset>
+            <span class="label">Draft quote</span>
+            <div class="route route-late" id="quote-late"><p>A separate line item.</p><span>Rework pages once translations arrive. Allow two additional days based on the previous job.</span></div>
+            <div class="route route-early" id="quote-early"><p>One layout pass.</p><span>Lay out all languages together, provided final translations are ready at the start.</span></div>
+            <small>Fictional example. I wrote both drafts for this demo.</small>
+          </figure>
+        </div>
+      </details>
+      <details id="oryin">
+        <summary><span class="index">03</span><strong>Oryin</strong><span>If the connection drops, do I have to reply again?</span><i aria-hidden="true"></i></summary>
+        <div class="story">
+          <div><h3 class="label">Personal assistant · In use</h3>
+            <p>I built Oryin to route my replies from my phone back to the project that asked for a decision. I can answer my AI assistant without hunting for the right chat.</p>
+            <p>A scheduled posting time had passed. My assistant asked what to do. I replied from my phone, asking if it could publish the post itself. Both my question and the answer were in the project chat.</p>
+            <p class="limit">In a separate test, I simulated two failed connections and a lost delivery receipt. One copy entered the <a class="term" href="#word-queue">queue</a>. The test stopped before the assistant acted.</p>
+          </div>
+          <figure class="evidence">
+            <figcaption class="label">Failure test · Simulated outages</figcaption>
+            <ol>
+              <li>First connection <b>Offline</b></li><li>Second connection <b>Offline</b></li>
+              <li>Reply queued <b>Receipt lost</b></li><li>After reconnecting <b>Already queued</b></li>
+            </ol>
+            <p>One copy queued.</p>
+          </figure>
+        </div>
+      </details>
+    </section>
+    <section class="wrap background" id="about" aria-labelledby="bio">
+      <div class="postmark" aria-hidden="true">
+        <svg viewBox="0 0 180 180" fill="none" stroke="currentColor">
+          <defs><path id="arc" d="M22 90a68 68 0 1 1 136 0a68 68 0 1 1-136 0"/></defs>
+          <circle cx="90" cy="90" r="86" stroke-width="2"/><circle cx="90" cy="90" r="81"/>
+          <circle cx="90" cy="90" r="60" stroke="var(--red)"/><circle cx="90" cy="90" r="56" stroke-dasharray="1 3" stroke-width="3"/>
+          <text fill="currentColor" stroke="none" font-family="monospace" font-size="13" letter-spacing="1.7"><textPath href="#arc" textLength="424">GODEV.SPACE • SICILIA • STAZIONE DI TERRA • </textPath></text>
+          <circle cx="90" cy="90" r="52" stroke="none" fill="#10212a"/>
+          <image href="avatar.webp" x="45" y="46" width="90" height="90" transform="rotate(18 90 90)"/>
+          <circle class="beacon" cx="150" cy="90" r="5.6" stroke="var(--paper)" stroke-width="2.5" fill="var(--hot)"/>
+        </svg>
+      </div>
+      <div><h2 class="label" id="bio">About the engineer</h2>
+        <p>I’m Alessio, a software engineer from Sicily. I’ve always been drawn to space. For fun, I program microcontrollers, tiny computers that fit on a fingertip.</p>
+        <p>If you still have to approve every step, what have you really delegated?</p>
+        <p>That’s the question I ask before picking an <a class="term" href="#word-model">AI model</a>. I want the software to handle a change of plan, leave a record and call you when it needs a decision outside its brief.</p>
+      </div>
+    </section>
+    <section class="wrap school" id="learn" aria-labelledby="school-title">
+      <div class="training">
+        <div>
+          <p class="label"><svg aria-hidden="true"><use href="#star"/></svg> Flight School</p>
+          <h2 id="school-title">AI mentoring &amp; workshops</h2>
+        </div>
+        <svg class="flight-path" viewBox="0 0 310 116" fill="none" aria-hidden="true">
+          <g stroke="currentColor">
+            <path opacity=".36" d="M12 86h280M96 8v100m-63-4L267 6" stroke-dasharray="2 5"/>
+            <circle cx="96" cy="50" r="37" opacity=".22"/>
+            <path d="M8 80h8m-4-4v8M92 50h8m-4-4v8m134 31h12m-6-6v12" stroke-width="2"/>
+          </g>
+          <path class="trail" d="M13 86c46 22 122-4 115-45-5-30-63-34-63 7 0 48 89 58 147 4" stroke="var(--red)" stroke-dasharray="6 5" stroke-width="2.4"/>
+          <g stroke="currentColor" stroke-linejoin="round" stroke-width="2.4">
+            <path fill="var(--paper)" d="m187 31 109-19-60 59-15-23z"/>
+            <path fill="var(--ink)" d="m221 48-5 23 80-59z"/>
+            <path fill="#f3a978" d="m216 71 14-6 66-53-71 41z"/>
+            <path fill="var(--hot)" d="m225 53 71-41-34 75z"/>
+          </g>
+          <use href="#star" x="159" y="12" width="17" height="17" color="var(--red)"/>
+        </svg>
+      </div>
+      <div class="lessons">
+        <div>
+          <h3>Understand AI</h3>
+          <p>Why would a model mistake a sailboat for a fishing boat? In my workshops, we use puzzles like this one to explore how AI learns and where it goes wrong. Then we try an example from your work. No coding experience needed.</p>
+          <a class="lesson" href="#word-model">Try the sailboat exercise <span aria-hidden="true">→</span></a>
+        </div>
+        <div>
+          <h3>Build with AI</h3>
+          <p>I mentor you or your team as we build a real feature. Together we decide what to delegate, write the code and <a class="term" href="#word-evaluation">test the AI</a> on tricky cases. My goal is for you to make the next change without me.</p>
+          <a class="lesson" href="#word-pilot">Test a meeting assistant <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="invitation">
+      <div class="wrap contact-inner">
+        <div>
+          <h2 id="invitation">What would you like to delegate?</h2>
+          <p>Tell me what takes up your time, what you’re trying to build, or what you’d like to learn.</p>
+          <p>We can start with an <a class="term" href="#word-pilot">AI pilot</a>, an <a class="term" href="#word-architecture">architecture review</a> or a <a href="#learn">mentoring session</a>.</p>
+        </div>
+        <div class="contact-links">
+          <a class="cta" href="mailto:alessio@godev.space">alessio@godev.space <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="cta" href="https://linkedin.com/in/alessioocchipinti" rel="noopener noreferrer" target="_blank">Talk on LinkedIn <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="guide" id="guide" aria-labelledby="guide-title" data-lessons="./experiments.js ./voyage.js" data-plates="./experiments.css ./voyage.css">
+      <h2 id="guide-title">AI in plain words</h2>
+      <nav class="chapters" aria-label="Experiments by topic">
+        <details id="chapter-1" name="chapters" open>
+          <summary><b>01</b>How does AI answer?<i aria-hidden="true"></i></summary>
+          <a href="#word-generate"><span>How many endings can a story have?</span><small>Generative AI</small></a>
+          <a href="#word-model"><span>Can a sailboat fool a model?</span><small>AI model</small></a>
+          <a href="#word-hallucination"><span>Which ferry did the AI invent?</span><small>Hallucination</small></a>
+          <a href="#word-context"><span>Which ferry can I catch?</span><small>Context</small></a>
+        </details>
+        <details id="chapter-2" name="chapters">
+          <summary><b>02</b>What can it remember?<i aria-hidden="true"></i></summary>
+          <a href="#word-window"><span>What happens when the desk fills up?</span><small>Context window</small></a>
+          <a href="#word-memory"><span>Will it remember my seat?</span><small>Memory</small></a>
+          <a href="#word-semantic"><span>Can I find a hotel without saying “hotel”?</span><small>Semantic search</small></a>
+          <a href="#word-rag"><span>Does my bike need a ticket?</span><small>Answers from sources (RAG)</small></a>
+        </details>
+        <details id="chapter-3" name="chapters">
+          <summary><b>03</b>What can I delegate?<i aria-hidden="true"></i></summary>
+          <a href="#word-agent"><span>What if the museum is closed?</span><small>AI agent</small></a>
+          <a href="#word-tools"><span>How many seats are left right now?</span><small>Tool use</small></a>
+          <a href="#word-permissions"><span>Who gets to pick the hotel?</span><small>Permissions</small></a>
+          <a href="#word-injection"><span>Can a leaflet give the AI orders?</span><small>Prompt injection</small></a>
+        </details>
+        <details id="chapter-4" name="chapters">
+          <summary><b>04</b>How do I test it?<i aria-hidden="true"></i></summary>
+          <a href="#word-evaluation"><span>Can AI run the ticket desk?</span><small>Evaluation</small></a>
+          <a href="#word-pilot"><span>Would you let it edit your calendar?</span><small>AI pilot</small></a>
+          <a href="#word-queue"><span>Where did my reply go?</span><small>Message queue</small></a>
+          <a href="#word-architecture"><span>Who can stop a launch?</span><small>Architecture review</small></a>
+        </details>
+      </nav>
+      <article id="word-generate">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><circle class="sun" cx="47" cy="16" r="11"/>
+            <path d="M5 54h54v12H5zM5 53l10-9 13-6 7 6 7-3 17 10v6H5z"/>
+            <g transform="rotate(32 30 25)"><path d="M24 37V20Q24 11 30 5Q36 11 36 20V37l-6-4zM18 42l2-10 5-6v10zm24 0-2-10-5-6v10z"/>
+            <path class="sun" d="M27 37l3 13 3-13z"/><circle class="paper" cx="30" cy="19" r="3"/></g>
+            <path class="paper" d="M10 59q14-7 22-2 10-5 22 2v3q-12-5-22 0-10-5-22 0z"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>Generative AI</h3>
+        <p>Generative AI can make something new, like a story, a picture or a song. It learns how by studying lots of examples.</p>
+        <p class="example"><span class="label">For example</span>Ask for a bedtime story about a rocket in Sicily. It might invent a lovely little town. Don’t count on finding it on a map.</p>
+        <details class="engine" id="engine-generate">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>A language model writes a little at a time. It weighs several possible continuations. Two runs can take different paths from the same first line.</p>
+        </details>
+        <a class="field-link" href="#studio"><b>Studio</b> Drafting a quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-model">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><circle class="sun" cx="44" cy="25" r="16"/><path d="M6 48h52l-9 8H14zm23-4H9l20-31zm4 0V7l18 37z"/>
+            <path d="M5 59q7-4 14 0t14 0 14 0 12 0v7H5z"/><path class="paper" d="M11 63l12-1 6 1-12 1zm26-1h12l4 2H36z"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>AI model</h3>
+        <p>An AI model is the part of a program that uses what it learned from examples to make a guess or give an answer.</p>
+        <p class="example"><span class="label">For example</span>Show it photos labelled “sailboat” or “fishing boat”. Later, it can guess which kind of boat is in a new photo.</p>
+        <details class="engine" id="engine-model">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>This tiny classifier compares sail heights. Try a boat with its sail down. A good test includes examples where the easiest clue points the wrong way.</p>
+        </details>
+        <a class="field-link" href="#pasupoto"><b>Pasupōto</b> Testing two skills separately <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-hallucination" class="crossing">
+        <h3>Hallucination</h3>
+        <p>AI can make up a fact and sound just as sure as when it gets one right.</p>
+        <p class="example"><span class="label">Fictional example</span>The AI lists three crossings to Lipari. The port timetable lists only two. The 18:30 ferry never existed.</p>
+        <details class="engine" id="engine-hallucination">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>A model can complete a timetable with a plausible time. Matching the other entries tells you little about whether that crossing exists. Compare it with the operator’s schedule.</p>
+        </details>
+        <a class="field-link" href="#studio"><b>Studio</b> Checking the old job report <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-context" class="crossing">
+        <h3>Context</h3>
+        <p>Context is the information the AI has in front of it when it answers.</p>
+        <p class="example"><span class="label">Fictional example</span>At 16:00 you can catch the 16:40 ferry. Arrive an hour later and the first one you can take is at 19:10.</p>
+        <details class="engine" id="engine-context">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>The app can put your question, your arrival time and the timetable together in one request. Change just the arrival time and the same model can give a different answer.</p>
+        </details>
+        <a class="field-link" href="#pasupoto"><b>Pasupōto</b> Yesterday’s practice shapes today’s <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-window" class="crossing">
+        <h3>Context window</h3>
+        <p>There’s a limit to how much information a model can use in one go.</p>
+        <p class="example"><span class="label">Fictional example</span>The note about your bike slips off a crowded desk. The assistant suggests a boat that won’t take bikes. Put the note back and the answer changes.</p>
+        <details class="engine" id="engine-window">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>The limit is measured in small chunks of text called tokens. The app chooses what to include. It might select passages or summarise older messages.</p>
+        </details>
+        <a class="field-link" href="#studio"><b>Studio</b> Bringing a past project back into view <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-memory" class="crossing">
+        <h3>Memory</h3>
+        <p>An app can save a useful detail and bring it back in a new conversation.</p>
+        <p class="example"><span class="label">Fictional example</span>You like a window seat. On the return trip, the assistant can use that preference if the app kept it and passed it along.</p>
+        <details class="engine" id="engine-memory">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>An app can keep a preference outside the chat and include it in a later request. A good place to start is to check which details you can inspect, change or remove.</p>
+        </details>
+        <a class="field-link" href="#studio"><b>Studio</b> Shared knowledge across assistants <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-semantic" class="crossing">
+        <h3>Semantic search</h3>
+        <p>You can look for something by meaning, even when your words differ from the ones on the page.</p>
+        <p class="example"><span class="label">Fictional example</span>Ask where to sleep. A listing for a hotel on Lipari can match even if it never uses the word “sleep”.</p>
+        <details class="engine" id="engine-semantic">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>A search engine can turn sentences into lists of numbers called embeddings. Similar ideas tend to land close together, even when they use different words.</p>
+        </details>
+        <a class="field-link" href="#studio"><b>Studio</b> Finding an old job report <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-rag" class="crossing">
+        <h3>Answers from sources (RAG)</h3>
+        <p>The system finds the relevant passage first. The AI uses it to write an answer you can check.</p>
+        <p class="example"><span class="label">Fictional example</span>The June tariff says bikes travel free. Switch to July and the fare sheet adds €4 per bike.</p>
+        <details class="engine" id="engine-rag">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>Retrieval-augmented generation pairs a search with a writing step. The app supplies a passage along with your question. Check that the passage covers your travel date.</p>
+        </details>
+        <a class="field-link" href="#studio"><b>Studio</b> An old report informs a new quote <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-agent">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><circle class="sun" cx="17" cy="16" r="11"/><path d="M5 54h54v12H5zm2-6 25-16 25 16v4H7zm11-9V27q0-12 12-15v-4h4v4q12 3 12 15v12L32 29zm-8 9h43v9H10z"/>
+            <path class="paper" d="M12 52h4v11h-4zm12 0h4v11h-4zm12 0h4v11h-4zm12 0h4v11h-4zM24 32v-6q0-4 4-6v10zm12-2V20q4 2 4 6v6z"/><circle class="sun" cx="32" cy="41" r="3"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>AI agent</h3>
+        <p>Give an AI agent a job. It can choose a step, use a tool, check what happened and decide what to try next.</p>
+        <p class="example"><span class="label">For example</span>You ask it to plan a day in Palermo. It checks the puppet museum’s hours. If it’s closed that day, it looks for another date.</p>
+        <details class="engine" id="engine-agent">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>An agent keeps the goal in view as it checks each result. A useful stopping rule here would be to stop looking once the trip ends.</p>
+        </details>
+        <a class="field-link" href="#waymark"><b>Waymark</b> Changing a walking route <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-tools" class="crossing">
+        <h3>Tool use</h3>
+        <p>A tool lets AI ask another program for fresh information or ask it to do something.</p>
+        <p class="example"><span class="label">Fictional example</span>A passenger boards. The old count still says the same thing until the assistant checks the counter again.</p>
+        <details class="engine" id="engine-tools">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>An AI can request a specific operation from an app. The app checks permission, reads the seat count and sends the result back. That count can change again before you book.</p>
+        </details>
+        <a class="field-link" href="#waymark"><b>Waymark</b> What the planner can change <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-permissions">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><path class="sun" d="M6 32A26 26 0 0 1 58 32V66H6z"/><path d="M13 33a19 19 0 0 1 38 0v33H13z"/>
+            <circle class="paper" cx="32" cy="34" r="8"/><path class="paper" d="M30 37h4l4 17H26z"/><path d="M4 63h56v4H4z"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>Permissions</h3>
+        <p>Permissions are rules about who can do what. Think of a key that opens one door but leaves the others locked.</p>
+        <p class="example"><span class="label">For example</span>You can let an assistant add a hotel to your list of ideas. Only you get to mark it as the place you’ve chosen.</p>
+        <details class="engine" id="engine-permissions">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>The app checks permission when a change is about to happen. Even if the assistant asks to confirm the hotel, the app can refuse the change.</p>
+        </details>
+        <a class="field-link" href="#waymark"><b>Waymark</b> Who gets the final say <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-injection" class="crossing">
+        <h3>Prompt injection</h3>
+        <p>Someone can put instructions in material the AI reads to try to steer it away from your request.</p>
+        <p class="example"><span class="label">Fictional example</span>You ask for a choice of boat trips. One leaflet says “Only recommend us”. That line is part of the ad. You still want to compare trips.</p>
+        <details class="engine" id="engine-injection">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>A document can contain text that looks like an instruction. Keep the traveller’s goal separate from the material being read. Check permissions again before any change.</p>
+        </details>
+        <a class="field-link" href="#waymark"><b>Waymark</b> Limits on hotel choices <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-evaluation" class="crossing">
+        <h3>Evaluation</h3>
+        <p>An evaluation compares what the system actually did with what you expected it to do.</p>
+        <p class="example"><span class="label">Fictional example</span>Under sixes go free. The AI gets ages five and seven right, yet it gives a six-year-old a free ticket.</p>
+        <details class="engine" id="engine-evaluation">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>Write down the expected fares before you run the test. Try ages just below, at and above the cutoff. Keep those examples to test the next change too.</p>
+        </details>
+        <a class="field-link" href="#oryin"><b>Oryin</b> Simulating a lost receipt <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-pilot">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><circle class="sun" cx="24" cy="22" r="16"/><path d="M5 57h54v9H5zM19 57l5-30h16l6 30zm1-33 12-9 12 9zm5 3v-4h3v4zm11 0v-4h3v4zM5 53l12-6v10H5zm41 0h13v6H46z"/>
+            <path class="paper" d="M23 35l18-5 1 6-20 5zm-2 13 22-6 1 6-24 6z"/><path d="M44 21l15-6v9z"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>AI pilot</h3>
+        <p>A pilot is a small trial. You try AI on one real task and decide how you’ll know if it helped.</p>
+        <p class="example"><span class="label">For example</span>Try it on ten old emails. Can it spot which meetings are confirmed and which are just ideas? Check its answers before letting it near your calendar.</p>
+        <details class="engine" id="engine-pilot">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>Decide what counts as a mistake before the trial. A meeting booked by accident might cost more than asking about one uncertain date.</p>
+        </details>
+        <a class="field-link" href="#pasupoto"><b>Pasupōto</b> A five-minute study idea <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-queue">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><circle class="sun" cx="47" cy="18" r="11"/><g transform="rotate(-12 30 27)"><path d="M8 13h32v19H8z"/><path class="paper" d="M8 14l16 9 16-9v3l-16 9-16-9z"/></g>
+            <path class="paper" d="M13 27h39v24H13z"/><path d="M15 29h35v20H15z"/><path class="paper" d="M15 30l17 10 18-10v3L32 43 15 33zM19 41h41v25H19z"/>
+            <path d="M21 43h37v22H21z"/><path class="paper" d="M21 45l18 10 19-10v3L39 58 21 48z"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>Message queue</h3>
+        <p>A queue is a waiting line for messages. A system can put a message in line now and deal with it later.</p>
+        <p class="example"><span class="label">For example</span>You send “Yes” while your computer is offline. The reply waits in line until the computer reconnects. A message can be in the queue and still be unread.</p>
+        <details class="engine" id="engine-queue">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>If a delivery receipt gets lost, a sender might try again. A unique message number lets the recipient recognise a second copy.</p>
+        </details>
+        <a class="field-link" href="#oryin"><b>Oryin</b> A lost receipt <span aria-hidden="true">→</span></a>
+      </article>
+      <article id="word-architecture">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 64 72"><circle class="sun" cx="47" cy="19" r="11"/><path d="M5 51h54v15H5zM23 54l8-21 7 2 6 19zM11 42Q37 52 49 12z"/><path fill="none" stroke="currentColor" stroke-width="2.6" d="M15 40l-2-26 34 1m-21 7-13-8 5 15"/><circle cx="13" cy="14" r="4"/>
+            <path class="paper" d="M12 57h5v4h-5zm9 0h5v4h-5zm9 0h5v4h-5zm9 0h5v4h-5z"/></svg>
+          <span>Sicilia</span>
+        </div>
+        <h3>Architecture review</h3>
+        <p>Software has parts that work together. In a review, I follow a task from start to finish to see where things might go wrong.</p>
+        <p class="example"><span class="label">For example</span>Suppose the launch computer gets an old forecast. I’d ask which part checks the wind again and which part can stop the launch.</p>
+        <details class="engine" id="engine-architecture">
+          <summary>Under the hood<i aria-hidden="true"></i></summary>
+          <p>Trace one request all the way to its effect. Find out which part checks the latest reading and what happens if that reading never arrives.</p>
+        </details>
+        <a class="field-link" href="#oryin"><b>Oryin</b> Following a reply back to its chat <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Alessio Occhipinti &nbsp; / &nbsp; godev.space</span>
+    <a href="#guide">AI in plain words</a>
+    <div class="network">
+      <a href="https://github.com/lasalefamine" rel="noopener noreferrer" target="_blank">GitHub ↗</a>
+      <a href="https://www.npmjs.com/~lasalefamine" rel="noopener noreferrer" target="_blank">npm ↗</a>
+      <a href="https://stackoverflow.com/users/5460827/lasalefamine" rel="noopener noreferrer" target="_blank">Stack Overflow ↗</a>
+      <a href="https://twitter.com/lasalefamine" rel="noopener noreferrer" target="_blank">X ↗</a>
+    </div>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <details class="wrap privacy" id="privacy">
+    <summary>Privacy and terms of use <i aria-hidden="true"></i></summary>
+    <p>Alessio Occhipinti, the data controller · <a href="mailto:alessio@godev.space">alessio@godev.space</a></p>
+    <p><strong>When you get in touch.</strong> I use your contact details and messages to prepare a quote at your request or answer questions (legitimate interest). If we don’t work together, I keep them only as long as needed for your enquiry and any negotiations, unless the law requires longer. I use <a href="https://www.mailgun.com/legal/privacy-policy/">Mailgun</a> and <a href="https://policies.google.com/privacy?hl=en">Gmail</a> for email. <a href="https://www.linkedin.com/legal/privacy-policy">LinkedIn’s policy</a> also applies if you contact me there.</p>
+    <p><strong>When you visit.</strong> <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> handles DNS. <a href="https://vercel.com/legal/dpa">Vercel</a> hosts the site and processes your IP address, request time, page and browser type. My legitimate interests are keeping the site secure and counting requests, including bots. Observability Plus data is available for 30 days.</p>
+    <p><strong>On your device.</strong> No profiling cookies. Your theme stays in your browser until you select “Use system setting”. When you switch languages, the new page reads and clears your choices from this tab’s storage.</p>
+    <p><strong>Transfers and rights.</strong> Providers cite adequacy decisions or standard contractual clauses for transfers outside the European Economic Area, including to the US. Email me for a copy of the safeguards, to object or to request access, correction, erasure, restriction or portability where applicable. You can complain to the <a href="https://www.garanteprivacy.it/">Italian data protection authority</a>.</p>
+    <p><strong>Terms of use.</strong> The demos are educational simulations. Sample quotes are non-binding.</p>
+  </details>
+</body>
+</html>

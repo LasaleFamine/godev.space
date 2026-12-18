@@ -1,0 +1,7 @@
+/* TEAM */
+Alessio Occhipinti — AI engineering and software architecture, Sicily
+https://github.com/lasalefamine
+
+/* SITE */
+English and Italian. HTML, CSS, JavaScript and Canvas.
+Barlow Condensed by The Barlow Project Authors (SIL Open Font License).

@@ -1,0 +1,60 @@
+/* Palette, type and motion for the illustrated ferry experiments (voyage.js).
+   Each plate is wrapped in <g class="vy">. Static markup shows the final state;
+   motion only plays the way in, so pause and reduced motion keep the outcome. */
+.experiment .vy {
+  --vy-sky: light-dark(#7fc4cf, #163658);
+  --vy-dusk: light-dark(#ffd08d, #dd805d);
+  --vy-cloud: light-dark(#fff4d7, #eca783);
+  --vy-sun: light-dark(#f96c37, #fd8859);
+  --vy-range: light-dark(#528a94, #435472);
+  --vy-cliff: light-dark(#285571, #223950);
+  --vy-deep: light-dark(#103149, #0b2236);
+  --vy-wave: light-dark(#73cbc8, #61aeb2);
+  --vy-surf: light-dark(#147187, #17566a);
+  --vy-lamp: light-dark(#fff3ce, #ffe4a1);
+  --vy-paint: light-dark(#ff7544, #ff8858);
+  --vy-enamel: light-dark(#fffae6, #faedce);
+  --vy-mark: light-dark(#ffdb86, #995031);
+  --vy-navy: light-dark(#102e45, #091e31);
+  --vy-sheet: light-dark(#fff9ec, #10283a);
+  --vy-ink: light-dark(#102e45, #f7edda);
+  --vy-hair: light-dark(#102e4559, #f7edda59);
+  --vy-tint: light-dark(#f4ecd8, #173549);
+  --vy-rust: light-dark(#ad3616, #ff9264);
+  --vy-mint: light-dark(#12635a, #85e0c3);
+  --vy-ok: light-dark(#17674f, #1f7a5c);
+  --vy-no: light-dark(#b2331a, #b83a1c);
+  --vy-stone: light-dark(#e7d3ad, #2c4153);
+  --vy-wood: light-dark(#c98a4b, #8a5a33);
+  --vy-cork: light-dark(#e8c48f, #4f4132);
+  --vy-lemon: light-dark(#ffd23f, #f2c94c);
+  --vy-leaf: light-dark(#3f7d4e, #5fa36f);
+  --vy-dot: light-dark(#102e45, #fff3ce);
+  --vy-line: light-dark(#102e45, #f7edda);
+}
+.experiment .vy text { font:700 12.5px/1 var(--mono); letter-spacing:0 }
+.experiment .vy .vy-s { font-size:11px }
+.experiment .vy .vy-l { font-size:15px }
+.experiment .vy .vy-xl { font-size:21px }
+
+.experiment .vy-from { animation:vy-from var(--fd, .6s) cubic-bezier(.22, .8, .32, 1) var(--fw, 0s) both }
+.experiment .vy-thump { animation:vy-thump var(--fd, .5s) cubic-bezier(.3, 1.35, .5, 1) var(--fw, 0s) both }
+.experiment .vy-sweep { animation:vy-sweep var(--fd, .45s) ease-in-out var(--fw, 0s) both }
+.experiment .vy-flicker { animation:vy-flicker var(--fd, 1.3s) linear var(--fw, 0s) both }
+.experiment .vy-flow { animation:vy-flow var(--fd, .45s) linear var(--fw, 0s) 3 both }
+@keyframes vy-from { from { translate:var(--fx, 0) var(--fy, 0); scale:var(--fs, 1); rotate:var(--fr, 0deg); opacity:var(--fo, 1) } }
+@keyframes vy-thump { from { scale:var(--fs, 1.7); rotate:var(--fr, 0deg); opacity:var(--fo, 0) } 60% { scale:.94; opacity:1 } }
+@keyframes vy-sweep { from { scale:0 1 } }
+@keyframes vy-flicker {
+  0%, 14% { opacity:1; translate:var(--fx, 0) var(--fy, 0) }
+  26% { opacity:.2 }
+  36% { opacity:.9 }
+  48% { opacity:.15 }
+  60% { opacity:.6 }
+}
+@keyframes vy-flow { from { stroke-dashoffset:16 } }
+
+@media (prefers-reduced-motion:reduce) {
+  .experiment .vy * { animation:none !important }
+}
+:root:has(#motion[aria-pressed=true]) .experiment .vy * { animation:none }
