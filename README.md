@@ -23,13 +23,15 @@ Open [English](http://127.0.0.1:48175/) or [Italian](http://127.0.0.1:48175/it/)
 
 Open **Observability → CDN Requests** in the [Vercel dashboard](https://vercel.com/dashboard) and filter to production. [Observability Plus](https://vercel.com/docs/observability/observability-plus#limitations) is active for this project. The 30-day window applies to observability data. Filter by host and exact path to exclude assets. Requests include failures, so also check status codes after release.
 
-The planned private report counts incoming production HTTP requests on exactly `godev.space/` and `godev.space/it/` per complete UTC day. Each path is a separate series. All methods and statuses count, including bots, retries, revalidations and prefetch requests that reach the host. A browser cache hit may make no request. The totals cannot establish how many people visited, read a page or made contact.
+Telemetry imports daily totals from Vercel for production HTTP requests to exactly `godev.space/` and `godev.space/it/` over each complete UTC day. Each path is a separate series. All methods and statuses count, including bots, retries, revalidations and prefetch requests that reach the host. A browser cache hit may make no request. The totals cannot establish how many people visited, read a page or made contact.
 
-The site sends nothing to the report. The external importer reads host aggregates and is currently off. Keep the two canonical links and the language switch aligned with those paths. Previews, other hosts, assets and redirect sources fall outside the filters. A browser following a redirect can request a counted path. Query strings and fragments are never report dimensions.
+The private archive and encrypted backups retain the UTC date and per-path totals beyond the dashboard’s 30-day window. They contain no individual request logs or visitor identifiers. The site runs no analytics script and forwards no events to Telemetry.
+
+Keep the two canonical links and the language switch aligned with those paths. Previews, other hosts, assets and redirect sources fall outside the filters. A browser following a redirect can request a counted path. Query strings and fragments are never report dimensions.
 
 The application creates no analytics cookie, cross-site identifier, tracking pixel, fingerprint, session replay or visit database. Switching languages passes the current exercise through tab-scoped session storage, consumed on arrival and ignored after 30 seconds. State stays on the device. The theme follows the OS by default. An explicit light or dark choice saves only that value in local storage under `orbita-theme`. Returning to the system setting removes the key. Provider logs may include network data. The dashboard window and provider data retention are different. Review the provider terms and both notices when changing hosting, retention, embeds or tracking.
 
-Record the release and the first verified full UTC day for each path. Check the redirect from `/it`, the www alias, refreshes and a returning browser with the old service worker. Verify the host’s path handling before using the report. An unavailable or partial day is a gap. Only an explicit count can establish zero.
+The first import covers 18 December 2026 UTC, including the previous site, the Orbita launch and release checks. The first possible full UTC day on Orbita is 19 December. Verify coverage before comparing days. An unavailable or partial day is a gap. Only an explicit count can establish zero.
 
 ## Delivery and recovery
 
